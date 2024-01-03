@@ -1,8 +1,4 @@
-# Home Artificial Intelligence 
-
-## Basics
-
-### What is Artificial Intelligence and what is its relation with Machine learning? 
+## Basics - Artificial Intelligence & Machine Learning: 
 
 - **Artificial Intelligence** is not equal to **Machine Learning**. 
 - One way of understanding could be - **AI** is a discipline, just like physics. 
