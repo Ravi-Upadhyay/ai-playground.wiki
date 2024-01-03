@@ -11,7 +11,6 @@
 
 > AI is a branch of computer science that deals with the creation of intelligent agents, which are systems that can reason, learn, and act autonomously.
 
----
 
 > AI is the theory and development of computer systems able to perform tasks normally requiring human intelligence.  
 
