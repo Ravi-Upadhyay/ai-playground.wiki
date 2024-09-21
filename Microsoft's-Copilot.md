@@ -2,6 +2,7 @@
 
 - [Ecosystem of Microsoft Copilot](#ecosystem-copilot)
 - [Use paid Github Copilot](#use-paid-github-copilot)
+- [Resources over the web](#resources)
 
 
 ---
@@ -42,3 +43,9 @@ As of this day, it can be classified into the three categories:
 |`Esc` | To cancel the ghost text any time | Text          |
 |`Ctrl + Enter` Win `Cmd + Enter` Mac | If  Ghost Test, miss or want to see more suggestions from AI | Text          |
 |`Ctrl + I` Win `Cmd + I` Mac | Invoke 'Inline Chat' | Text          |
+
+---
+
+## Resources over the web<a name="resources"></a>
+
+- [VS Code - Copilot, overview](https://code.visualstudio.com/docs/copilot/overview)
